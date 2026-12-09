@@ -1,1 +1,1 @@
-# microsoft.journey
+# Microsoft.journey
